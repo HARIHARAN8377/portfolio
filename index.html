@@ -1,0 +1,366 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hariharan | Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0b1120;
+    color: white;
+}
+
+/* Navbar */
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #0b1120;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #38bdf8;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+/* Hero */
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding: 100px 10% 50px;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.hero h3 {
+    font-size: 24px;
+    color: #38bdf8;
+}
+
+.hero h1 {
+    font-size: 55px;
+    margin: 15px 0;
+}
+
+.hero h2 {
+    font-size: 30px;
+    color: #a78bfa;
+}
+
+.hero p {
+    margin: 20px 0;
+    line-height: 1.8;
+    color: #cbd5e1;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background: #38bdf8;
+    color: #0b1120;
+    text-decoration: none;
+    border-radius: 6px;
+    margin-top: 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #a78bfa;
+    transform: translateY(-3px);
+}
+
+/* Sections */
+section {
+    padding: 90px 10%;
+}
+
+.heading {
+    text-align: center;
+    font-size: 35px;
+    margin-bottom: 40px;
+}
+
+.heading span {
+    color: #38bdf8;
+}
+
+.about p {
+    text-align: center;
+    max-width: 800px;
+    margin: auto;
+    line-height: 2;
+    color: #cbd5e1;
+}
+
+/* Skills */
+.skills-container,
+.projects-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.skill, .project, .education-card {
+    background: #172033;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+    border: 1px solid #26354d;
+    transition: 0.3s;
+}
+
+.skill:hover, .project:hover, .education-card:hover {
+    transform: translateY(-8px);
+    border-color: #38bdf8;
+}
+
+.skill h3 {
+    color: #38bdf8;
+}
+
+/* Projects */
+.project {
+    text-align: left;
+}
+
+.project h3 {
+    color: #38bdf8;
+    margin-bottom: 15px;
+}
+
+.project p {
+    color: #cbd5e1;
+    line-height: 1.7;
+}
+
+/* Education */
+.education-card h3 {
+    color: #38bdf8;
+    margin-bottom: 10px;
+}
+
+.education-card p {
+    color: #cbd5e1;
+    line-height: 1.7;
+}
+
+/* Contact */
+.contact {
+    text-align: center;
+}
+
+.contact p {
+    margin: 15px;
+    color: #cbd5e1;
+}
+
+.contact a {
+    color: #38bdf8;
+    text-decoration: none;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #172033;
+    color: #cbd5e1;
+}
+
+/* Responsive */
+@media(max-width: 700px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 0 7px;
+        font-size: 13px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .hero h2 {
+        font-size: 23px;
+    }
+
+    section {
+        padding: 80px 7%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Hariharan.</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- Home -->
+<section class="hero" id="home">
+    <div class="hero-content">
+        <h3>Hello, I'm</h3>
+        <h1>Hariharan R</h1>
+        <h2>Aspiring Full Stack Developer</h2>
+
+        <p>
+            I'm a Computer Science Engineering student at
+            Kongu Engineering College. I'm passionate about
+            technology, software development and building
+            creative web applications.
+        </p>
+
+        <a href="#contact" class="btn">Contact Me</a>
+        <a href="resume.pdf" class="btn" download>Download Resume</a>
+    </div>
+</section>
+
+<!-- About -->
+<section class="about" id="about">
+    <h2 class="heading">About <span>Me</span></h2>
+
+    <p>
+        I am Hariharan R, pursuing B.E. Computer Science and
+        Engineering at Kongu Engineering College.
+        I am interested in Full Stack Development and
+        continuously improving my programming and problem-solving
+        skills. I enjoy learning new technologies and developing
+        practical projects.
+    </p>
+</section>
+
+<!-- Skills -->
+<section id="skills">
+    <h2 class="heading">My <span>Skills</span></h2>
+
+    <div class="skills-container">
+        <div class="skill"><h3>Java</h3></div>
+        <div class="skill"><h3>HTML</h3></div>
+        <div class="skill"><h3>CSS</h3></div>
+        <div class="skill"><h3>JavaScript</h3></div>
+        <div class="skill"><h3>Python</h3></div>
+        <div class="skill"><h3>SQL</h3></div>
+        <div class="skill"><h3>DBMS</h3></div>
+        <div class="skill"><h3>Problem Solving</h3></div>
+    </div>
+</section>
+
+<!-- Projects -->
+<section id="projects">
+    <h2 class="heading">My <span>Projects</span></h2>
+
+    <div class="projects-container">
+
+        <div class="project">
+            <h3>Insurance Policy Management System</h3>
+            <p>
+                A web-based application to manage insurance
+                customers, agents and policies using HTML,
+                CSS, JavaScript, Python Flask and PostgreSQL.
+            </p>
+        </div>
+
+        <div class="project">
+            <h3>Diabetes Prediction Using ML</h3>
+            <p>
+                A machine learning project that predicts
+                diabetes using patient health-related data
+                and classification algorithms.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- Education -->
+<section id="education">
+    <h2 class="heading">My <span>Education</span></h2>
+
+    <div class="education-card">
+        <h3>Kongu Engineering College</h3>
+        <p>B.E Computer Science and Engineering</p>
+        <p>2024 - 2028</p>
+    </div>
+</section>
+
+<!-- Contact -->
+<section class="contact" id="contact">
+    <h2 class="heading">Contact <span>Me</span></h2>
+
+    <p>Email: <a href="mailto:yourmail@gmail.com">
+        yourmail@gmail.com</a></p>
+
+    <p>GitHub:
+        <a href="https://github.com/" target="_blank">
+        Visit GitHub</a>
+    </p>
+
+    <p>LinkedIn:
+        <a href="https://www.linkedin.com/" target="_blank">
+        Visit LinkedIn</a>
+    </p>
+</section>
+
+<footer>
+    <p>Copyright © 2026 Hariharan R | All Rights Reserved</p>
+</footer>
+
+<script>
+    // Smooth scrolling for navigation
+    document.querySelectorAll('nav a').forEach(link => {
+        link.addEventListener('click', function(e) {
+            const target = document.querySelector(this.getAttribute('href'));
+            if (target) {
+                e.preventDefault();
+                target.scrollIntoView({ behavior: 'smooth' });
+            }
+        });
+    });
+</script>
+
+</body>
+</html>
+.00.
